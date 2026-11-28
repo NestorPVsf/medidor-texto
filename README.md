@@ -100,3 +100,5 @@ En una gestoría de cuatro personas tardaban tres días en cuadrar las facturas 
 ## English summary
 
 I built this Claude Code skill so an agent can't call a draft finished without measuring it. It scores how machine-written a Spanish or English text sounds (five checks, 0 to 100) and exits non-zero when the text misses the thresholds. It's local, stdlib-only Python 3, with no network. Install it with `git clone https://github.com/NestorPVsf/medidor-texto ~/.claude/skills/medidor-texto`, then run `bash ~/.claude/skills/medidor-texto/medidor-texto.check.sh` (12 cases, you want `TODO OK`). Exit codes: 0 pass, 1 fail, 2 couldn't measure. I adapted it from an MIT-licensed detector by Jake Schincariol; the Spanish lexicon, the exit codes and the calibration are mine. A green means the text lacks the tells it checks for. It doesn't mean the text is good.
+
+More about my work: [nestormartinez.dev](https://www.nestormartinez.dev).
